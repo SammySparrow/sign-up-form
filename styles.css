@@ -1,8 +1,17 @@
 @font-face {
   font-family: "Norse";
-  src: url("Norse-Bold.woff2") format("woff2"),
-    url("Norse-Bold.woff") format("woff");
+  src: url("./fonts/Norse-Bold.woff2") format("woff2"),
+    url("./fonts/Norse-Bold.woff") format("woff");
   font-weight: bold;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Open Sans";
+  src: url("./fonts/OpenSans.woff2") format("woff2"),
+    url("./fonts/OpenSans.woff") format("woff");
+  font-weight: normal;
   font-style: normal;
   font-display: swap;
 }
@@ -11,4 +20,52 @@
   padding: 0;
   margin: 0;
   box-sizing: border-box;
+}
+
+body {
+  font-family: "Open Sans", sans-serif;
+  display: flex;
+}
+
+header {
+  background: center / cover url(./images/halie-west-25xggax4bSA-unsplash.jpg);
+  width: clamp(300px, 55vw, 600px);
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: end;
+  padding-bottom: 10px;
+  text-align: center;
+}
+
+h1 {
+  color: white;
+  font-family: "Norse";
+  font-size: 5rem;
+}
+
+#banner {
+  background-color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 160px;
+  width: 100%;
+  position: relative;
+  bottom: 55%;
+  padding: 10px;
+}
+
+#odin {
+  height: 100%;
+}
+
+header p,
+header a {
+  color: #f4f4f4;
+  font-size: 0.7rem;
+}
+
+main {
+  max-inline-size: 66ch;
 }
