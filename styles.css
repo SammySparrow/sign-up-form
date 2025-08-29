@@ -24,6 +24,8 @@
 
 body {
   font-family: "Open Sans", sans-serif;
+  font-weight: bold;
+  color: #1f1f1f;
   display: flex;
 }
 
@@ -67,5 +69,90 @@ header a {
 }
 
 main {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  background-color: #ebebeb;
+  width: 60%;
+  font-size: 1.2rem;
+}
+
+.tagline {
+  margin-bottom: 15px;
+}
+
+.tagline p {
   max-inline-size: 66ch;
+  margin-left: 30px;
+}
+
+.tagline > p {
+  margin-bottom: 20px;
+}
+
+.form-body {
+  background-color: #f4f4f4;
+  color: #3d3d3d;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  padding: 30px;
+  padding-top: 15px;
+  box-shadow: 0px 3px 17px -9px;
+}
+
+.row {
+  display: flex;
+  gap: 50px;
+}
+
+.row div {
+  display: flex;
+  flex-direction: column;
+}
+
+label {
+  font-size: 0.7rem;
+}
+
+input {
+  background-color: #f4f4f4;
+  border-radius: 3px;
+  border: 1px solid #cccccc;
+  padding: 5px;
+  width: 250px;
+}
+
+input:focus {
+  box-shadow: 0px 3px 15px -8px;
+}
+
+input:invalid {
+  border: 1px solid red;
+}
+
+.bottom {
+  font-size: 1rem;
+  margin: 30px;
+}
+
+.bottom a {
+  color: #596d48;
+  text-decoration: none;
+}
+
+button {
+  background-color: #596d48; /* Green */
+  border: none;
+  color: white;
+  padding: 15px 32px;
+  font-size: 1rem;
+  border-radius: 5px;
+  margin-bottom: 15px;
+  transition: all 0.3s ease-out;
+}
+
+button:hover {
+  background-color: #809f64;
+  scale: 1.01;
 }
